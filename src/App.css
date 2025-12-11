@@ -2,37 +2,100 @@
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.dropdown-container {
+  width: 500px;
+  position: relative;
+  font-family: Arial, sans-serif;
+  margin: auto;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.dropdown-box {
+  border: 1px solid #ccc;
+  padding: 10px 12px;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
   display: flex;
-  flex-direction: column;
+  justify-content: space-between;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.dropdown-icon {
+  transition: transform 0.25s ease;
+  font-size: 12px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.dropdown-icon.rotate {
+  transform: rotate(180deg);
+}
+
+.dropdown-menu {
+  position: absolute;
+  width: 100%;
+  background: white;
+  border: 1px solid #ccc;
+  margin-top: 4px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.dropdown-options {
+  padding: 10px;
+  color: gray;
+  font-size: 14px;
+}
+
+.search-data {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+   box-sizing: border-box;
+}
+
+.result-container {
+  max-height: 500px;
+  overflow-y: scroll;
+}
+
+.res{
+  display:block;
+  text-align: left;
+  padding: 8px;
+  color:black;
+}
+
+.selected-chips-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  max-width: 80%;
+}
+
+
+.selected-chips {
+  display: flex;
+  align-items: center;
+  font-size: 15px;
+  background-color: #e5e4e4;
+  color: rgb(53, 50, 50);
+  border-radius: 8px;
+  gap: 8px;
+  padding: 2px;
+}
+
+.button-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 5px;
+}
+
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  text-decoration: underline;
+  color: rgb(58, 58, 255);
+  font-size: 15px;
 }
